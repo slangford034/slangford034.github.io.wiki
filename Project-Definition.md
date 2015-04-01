@@ -8,4 +8,8 @@
 
 ## Who is your audience?
 
+*  The primary audience for this website involves two major players. First, are potential employers. This includes design professionals in the industry, hiring managers, and principals. Second, are potential clients for freelance work or additional jobs. The website needs to cater to their requests and needs when determining how to present my work and what elements to include on my site. 
+
 ## What should be the experience of your site?
+
+*  Since employers and clients are likely to be busy at any given moment, it is important that my website provide  easy to access, easy to understand, and quick navigation of all elements of the site. It needs to display my best work in the most professional manner as possible and should provide an overall understanding of what talents I have to offer, my experience and knowledge, and a robust and consistent quality. Viewers should experience a strong focus on the work, and gain a good understanding of the traits I can serve them with.
