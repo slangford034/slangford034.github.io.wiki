@@ -4,7 +4,7 @@
 
 ## What can be improved?
 
-*  Currently, my website does not include additional elements for each piece, showing how I used the design process, and little, or no explanation is given as to why the project was used. Some of the images can be difficult to see, and don't include any context as to how they would be used. Finally, not all of the pages are displayed in a cohesive, consistent manner. Most of these issues revolve around the presentation of the work, so my solutions will revolve around the goal of improving the way the work is displayed.
+*  Currently, my website does not include additional elements for each piece, showing how I used the design process, and little, or no explanation is given as to what the project does. Some of the images can be difficult to see, and don't include any context as to how they would be used. Finally, not all of the pages are displayed in a cohesive, consistent manner. Most of these issues revolve around the presentation of the work, so my solutions will revolve around the goal of improving the way the work is displayed.
 
 ## Who is your audience?
 
